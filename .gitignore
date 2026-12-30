@@ -1,0 +1,57 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Env (chaves nunca versionadas)
+# Cobre .env, .env.local, .env.*.local e qualquer variante (.env.production etc).
+.env
+.env.*
+!.env.example
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Playwright MCP artifacts
+.playwright-mcp
+
+# Capturas de QA (validação visual local, ~33 MB)
+.validation
+
+# Fontes de mídia bruta (as cópias otimizadas ficam em public/assets)
+IMAGENS PARA SITE/
+IMAGENS PARA SITE TESTE/
+
+# Arquivos-fonte do estúdio (PDF/EPS/AI, ~84 MB).
+# O repo guarda só os derivados rasterizados em public/assets/brand/,
+# que é o que o site realmente serve.
+Marca Dra. Samara Dantas (Aprovado)-*/
+
+# Capturas de QA e testes manuais
+qa-*.png
+pid-*.png
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# Referências e anotações locais
+ref-*.png
+ref-*.jpg
+ref-*.txt
